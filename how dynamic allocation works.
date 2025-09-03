@@ -1,0 +1,19 @@
+// here initially the array size was 0, later when we pushed elements the size of array got doubled according to the elements got pushed. run this code and see the output.
+#include <iostream>
+#include <vector>
+using namespace std;
+int main() {
+    vector <int> vec;
+    vec.push_back(0); //array created of size 1
+    vec.push_back(1); //array got doubled to push an element
+    vec.push_back(2); //again array got doubled to store another element
+    vec.push_back(3); //here it had one space left
+    vec.push_back(4); //space filled so array got doubled again
+    
+    cout << "size:" << vec.size() << endl;
+    cout << "capacity:" << vec.capacity() << endl;
+    
+}
+
+
+//so here the size becomes 5 and the capacity becomes 8.
